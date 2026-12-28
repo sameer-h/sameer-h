@@ -9,8 +9,3 @@
 </p>
 
 ---
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sameer-h/sameer-h/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/sameer-h/sameer-h/output/github-snake.svg">
-</picture>
